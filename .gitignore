@@ -1,0 +1,13 @@
+# Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]serSettings/
+[Uu]serSettings.meta
+[Bb]uild/
+[Bb]uilds/
+*.csproj
+*.sln
+.vs/
+.codely-cli/
